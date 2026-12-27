@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" width="100%" alt="Arda Çankaya, Management Information Systems. Tangled lines straighten into even lanes.">
+</picture>
+
 ### Hi, I'm Arda
 
 I study Management Information Systems at İzmir Bakırçay University. I like finding where a job slows down and designing a smoother way to do it. My interests are banking, process improvement, digital products and data.
