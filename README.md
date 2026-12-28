@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
-  <img src="assets/banner-light.jpg" width="100%" alt="Arda Çankaya. Tangled threads cross a blue line and continue as seven straight lines.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-light.jpg">
+  <img src="assets/banner-dark.jpg" width="100%" alt="Arda Çankaya. Tangled threads cross a blue line and continue as seven straight lines.">
 </picture>
 
 ### Hi, I'm Arda
