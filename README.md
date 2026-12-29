@@ -13,7 +13,7 @@ I study Management Information Systems at İzmir Bakırçay University. I like f
 
 I define the needs and how things should work, build with AI coding tools and review the results.
 
-[LinkedIn](https://www.linkedin.com/in/ardacankayamis)
+[My website](https://ardacankyaa.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/ardacankayamis)
 
 ---
 
@@ -26,3 +26,5 @@ I define the needs and how things should work, build with AI coding tools and re
 - [RIMVO](https://github.com/ardacankyaa/rimvo/blob/main/README.tr.md): tarayıcıda çalışan bir DJ konsolu. [Dene](https://ardacankyaa.github.io/rimvo/)
 
 İhtiyaçları ve işin nasıl yürüyeceğini ben belirliyorum, yapay zekâ destekli kodlama araçlarıyla geliştirip sonucu değerlendiriyorum.
+
+[Kişisel sitem](https://ardacankyaa.github.io/)
